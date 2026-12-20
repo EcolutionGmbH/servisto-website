@@ -30,7 +30,7 @@ svg.keys { display: block; fill: none; stroke: currentColor; stroke-linecap: rou
 .site-header { position: sticky; top: 0; z-index: 10; background: var(--green); color: var(--bone); border-bottom: 1px solid rgba(201,165,92,.35); }
 .site-header .wrap { display: flex; align-items: center; justify-content: space-between; height: 68px; }
 .brand { display: inline-flex; align-items: center; gap: 14px; font-family: var(--serif); font-size: 20px; font-weight: 500; letter-spacing: .3em; text-decoration: none; color: var(--bone); }
-.brand svg { width: 30px; height: 30px; color: var(--brass); stroke-width: 9; }
+.brand img.icon { width: 30px; height: 30px; border-radius: 7px; display: block; }
 .nav { display: flex; gap: 30px; align-items: center; font-size: 15px; }
 .nav a { text-decoration: none; color: rgba(245,246,247,.72); }
 .nav a:hover { color: var(--bone); }
@@ -44,7 +44,7 @@ svg.keys { display: block; fill: none; stroke: currentColor; stroke-linecap: rou
 .emblem { position: relative; justify-self: center; width: min(100%, 380px); aspect-ratio: 1; color: var(--brass); }
 .emblem::before { content: ""; position: absolute; inset: 0; border: 1px solid rgba(201,165,92,.55); border-radius: 50%; }
 .emblem::after { content: ""; position: absolute; inset: 14px; border: 1px solid rgba(201,165,92,.22); border-radius: 50%; }
-.emblem svg { position: absolute; inset: 13%; width: 74%; height: 74%; stroke-width: 3.6; }
+.emblem img.icon { position: absolute; inset: 14px; width: calc(100% - 28px); height: calc(100% - 28px); border-radius: 50%; object-fit: cover; }
 
 .stores { display: flex; gap: 14px; flex-wrap: wrap; }
 .store { display: inline-flex; flex-direction: column; min-width: 200px; padding: 13px 22px; border: 1px solid rgba(201,165,92,.6); border-radius: 2px; color: var(--bone); text-decoration: none; cursor: default; }
