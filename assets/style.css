@@ -29,8 +29,8 @@ svg.keys { display: block; fill: none; stroke: currentColor; stroke-linecap: rou
 /* Header: dunkel auf allen Seiten */
 .site-header { position: sticky; top: 0; z-index: 10; background: var(--green); color: var(--bone); border-bottom: 1px solid rgba(201,165,92,.35); }
 .site-header .wrap { display: flex; align-items: center; justify-content: space-between; height: 68px; }
-.brand { display: inline-flex; align-items: center; gap: 14px; font-family: var(--serif); font-size: 20px; font-weight: 500; letter-spacing: .3em; text-decoration: none; color: var(--bone); }
-.brand img.icon { width: 30px; height: 30px; border-radius: 5px; display: block; }
+.brand { display: inline-flex; align-items: center; gap: 14px; font-family: var(--serif); font-size: 20px; font-weight: 500; letter-spacing: .3em; text-decoration: none; color: var(--brass); }
+.brand img.keys-mark { width: 44px; height: 44px; display: block; filter: drop-shadow(0 2px 4px rgba(0,0,0,.45)); }
 .nav { display: flex; gap: 30px; align-items: center; font-size: 15px; }
 .nav a { text-decoration: none; color: rgba(245,246,247,.72); }
 .nav a:hover { color: var(--bone); }
