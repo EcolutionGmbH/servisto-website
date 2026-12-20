@@ -81,3 +81,13 @@ footer nav { display: flex; gap: 20px; }
   section { padding: 64px 0; }
   .hero { padding: 80px 0 72px; }
 }
+
+/* Legal text */
+.legal h2 { font-family: var(--serif); font-weight: 500; font-size: 24px; margin: 40px 0 10px; }
+.legal p, .legal li { color: #2b2b2b; }
+.legal ul { padding-left: 22px; }
+.legal dl { margin: 0 0 24px; display: grid; grid-template-columns: max-content 1fr; gap: 8px 28px; }
+.legal dt { color: var(--mute); }
+.legal dd { margin: 0; }
+.legal .meta { color: var(--mute); font-size: 14px; }
+@media (max-width: 640px) { .legal dl { grid-template-columns: 1fr; gap: 0; } .legal dd { margin-bottom: 12px; } }
