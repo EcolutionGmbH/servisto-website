@@ -30,7 +30,7 @@ svg.keys { display: block; fill: none; stroke: currentColor; stroke-linecap: rou
 .site-header { position: sticky; top: 0; z-index: 10; background: var(--green); color: var(--bone); border-bottom: 1px solid rgba(201,165,92,.35); }
 .site-header .wrap { display: flex; align-items: center; justify-content: space-between; height: 68px; }
 .brand { display: inline-flex; align-items: center; gap: 14px; font-family: var(--serif); font-size: 20px; font-weight: 500; letter-spacing: .3em; text-decoration: none; color: var(--bone); }
-.brand img.icon { width: 30px; height: 30px; border-radius: 7px; display: block; box-shadow: 0 0 0 1px rgba(228,208,159,.25), 0 3px 8px rgba(0,0,0,.5); }
+.brand img.icon { width: 30px; height: 30px; border-radius: 5px; display: block; }
 .nav { display: flex; gap: 30px; align-items: center; font-size: 15px; }
 .nav a { text-decoration: none; color: rgba(245,246,247,.72); }
 .nav a:hover { color: var(--bone); }
