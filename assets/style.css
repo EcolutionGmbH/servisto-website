@@ -85,7 +85,8 @@ footer nav { display: flex; gap: 20px; }
 /* Legal text */
 .legal h2 { font-family: var(--serif); font-weight: 500; font-size: 24px; margin: 40px 0 10px; }
 .legal p, .legal li { color: #2b2b2b; }
-.legal ul { padding-left: 22px; }
+.legal ul, .legal ol { padding-left: 22px; }
+.legal h3 { font-family: var(--serif); font-weight: 500; font-size: 19px; margin: 26px 0 6px; }
 .legal dl { margin: 0 0 24px; display: grid; grid-template-columns: max-content 1fr; gap: 8px 28px; }
 .legal dt { color: var(--mute); }
 .legal dd { margin: 0; }
